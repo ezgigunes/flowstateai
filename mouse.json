@@ -1,0 +1,233 @@
+[
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 490.12890625,
+        "y": 507.84375,
+        "time": 1768860856.345485
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 443.1328125,
+        "y": 562.55078125,
+        "time": 1768860857.8613539
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 443.1328125,
+        "y": 562.55078125,
+        "time": 1768860858.2446988
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.right",
+        "x": 486.37109375,
+        "y": 542.96875,
+        "time": 1768860860.833633
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 910.00390625,
+        "y": 52.828125,
+        "time": 1768860870.0279639
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1268.9765625,
+        "y": 307.04296875,
+        "time": 1768860872.528171
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.right",
+        "x": 722.03515625,
+        "y": 314.703125,
+        "time": 1768862490.638112
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 639.53125,
+        "y": 335.26171875,
+        "time": 1768862491.5222452
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 639.53125,
+        "y": 335.26171875,
+        "time": 1768862492.772912
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1455.85546875,
+        "y": 56.828125,
+        "time": 1768862494.439182
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 913.5390625,
+        "y": 50.5390625,
+        "time": 1768862497.339212
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1131.09375,
+        "y": 305.0546875,
+        "time": 1768862500.305402
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1001.19140625,
+        "y": 399.04296875,
+        "time": 1768862501.505037
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 912.86328125,
+        "y": 49.8359375,
+        "time": 1768862519.771583
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1219.28515625,
+        "y": 312.06640625,
+        "time": 1768862521.254921
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1287.484375,
+        "y": 115.390625,
+        "time": 1768917891.159277
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1325.87890625,
+        "y": 166.2109375,
+        "time": 1768917892.726752
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 912.0078125,
+        "y": 50.23828125,
+        "time": 1768917900.0242848
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1245.03125,
+        "y": 305.66796875,
+        "time": 1768917901.476351
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 607.99609375,
+        "y": 304.26953125,
+        "time": 1768918622.019952
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 607.99609375,
+        "y": 304.26953125,
+        "time": 1768918622.352545
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 37.59765625,
+        "y": 40.97265625,
+        "time": 1768918625.572441
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 943.26953125,
+        "y": 272.42578125,
+        "time": 1768918630.219587
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.right",
+        "x": 943.26953125,
+        "y": 272.42578125,
+        "time": 1768918630.752819
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1095.5703125,
+        "y": 207.7109375,
+        "time": 1768918633.153219
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1087.94140625,
+        "y": 218.42578125,
+        "time": 1768918634.185756
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 608.7109375,
+        "y": 416.9140625,
+        "time": 1768918639.586111
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 594.953125,
+        "y": 275.2890625,
+        "time": 1768918640.670233
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 216.09765625,
+        "y": 163.70703125,
+        "time": 1768918662.052286
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1320.6875,
+        "y": 836.52734375,
+        "time": 1768918678.735874
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1278.22265625,
+        "y": 760.51171875,
+        "time": 1768918680.568877
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 878.87109375,
+        "y": 55.61328125,
+        "time": 1768918682.357396
+    },
+    {
+        "event": "mouse_click",
+        "button": "Button.left",
+        "x": 1215.7109375,
+        "y": 301.8515625,
+        "time": 1768918683.802644
+    }
+]

@@ -1,0 +1,1930 @@
+[
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323265.12414
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323265.481832
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323265.777001
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323266.2199569
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323266.3952022
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323266.9914072
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323267.169661
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "h",
+        "timestamp": 1770323267.634048
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323267.95627
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "b",
+        "timestamp": 1770323268.112426
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323268.264278
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323268.820195
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323270.5671208
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323270.675547
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323270.7901802
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323271.0805671
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323271.686943
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323271.924921
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323272.12183
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323272.365506
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323272.503256
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323272.641282
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323273.012862
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323273.192466
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323273.319123
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323273.447239
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323273.6073978
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323275.648743,
+        "x": 1117.0234375,
+        "y": 192.12890625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323278.937598
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "c",
+        "timestamp": 1770323279.113261
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323280.349358,
+        "x": 331.56640625,
+        "y": 767.0859375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323280.715843,
+        "x": 315.265625,
+        "y": 759.88671875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323281.296155
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "v",
+        "timestamp": 1770323281.500813
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.enter",
+        "timestamp": 1770323282.145772
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323296.69937,
+        "x": 167.265625,
+        "y": 922.40234375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323302.1650271,
+        "x": 208.3515625,
+        "y": 406.41015625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323308.565129,
+        "x": 227.9140625,
+        "y": 425.34375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323310.099635,
+        "x": 1043.5546875,
+        "y": 227.57421875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323310.715779,
+        "x": 970.80078125,
+        "y": 235.6484375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "f",
+        "timestamp": 1770323311.4398131
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323311.817676
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323311.957303
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "w",
+        "timestamp": 1770323313.6685581
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323314.4362738
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323314.723399
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323314.854354
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323315.51355
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323315.746327
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323316.537461
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323316.723389
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323318.9323552,
+        "x": 879.28515625,
+        "y": 380.50390625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323319.131495,
+        "x": 879.28515625,
+        "y": 380.50390625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323319.6817842,
+        "x": 870.69140625,
+        "y": 360.57421875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323319.8648078,
+        "x": 870.56640625,
+        "y": 360.44921875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323326.28194,
+        "x": 934.6953125,
+        "y": 307.90234375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323327.4148211,
+        "x": 72.015625,
+        "y": 473.60546875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323344.281535,
+        "x": 928.88671875,
+        "y": 308.98046875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323344.447843,
+        "x": 928.88671875,
+        "y": 308.98046875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323355.869132,
+        "x": 330.3125,
+        "y": 561.65234375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323360.048063,
+        "x": 324.6953125,
+        "y": 267.19140625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323360.657841
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323360.887605
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323361.750588
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "c",
+        "timestamp": 1770323362.283662
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323373.865497,
+        "x": 71.6328125,
+        "y": 58.328125
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323375.381252,
+        "x": 269.0234375,
+        "y": 763.87109375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323375.8983932,
+        "x": 263.4296875,
+        "y": 759.56640625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323376.2589881
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "v",
+        "timestamp": 1770323376.419104
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323377.6989272
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323378.445805
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323378.688527
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323379.6971111
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323380.479404
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323380.686851
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323380.951379
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323381.158048
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323381.4351811
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323381.6773329
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.enter",
+        "timestamp": 1770323387.0029068
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323400.2316601,
+        "x": 256.703125,
+        "y": 749.05078125
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323402.14869
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323402.3467672
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323402.515425
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323402.605342
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323402.7770822
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323403.58676
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323403.80768
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323403.989353
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323404.176807
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323404.538497
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323404.823863
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323404.939127
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323405.6000938
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u011f",
+        "timestamp": 1770323406.017371
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323406.276171
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323406.497956
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323406.674788
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "g",
+        "timestamp": 1770323406.9870589
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u00f6",
+        "timestamp": 1770323407.67103
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323407.9320471
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323408.107438
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "v",
+        "timestamp": 1770323408.311699
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323408.616771
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323408.74591
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323408.971752
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323409.0438788
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323409.381797
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323409.661561
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323409.818419
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "p",
+        "timestamp": 1770323409.990325
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323410.180112
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323410.402698
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323410.618879
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323411.0310452
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323411.623583
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323411.902199
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323412.0660732
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323412.193825
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323412.3950279
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323412.603568
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323412.808767
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "h",
+        "timestamp": 1770323413.325452
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323413.469795
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "p",
+        "timestamp": 1770323413.6970859
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323413.86319
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323414.106658
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323414.3576078
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323414.79696
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323415.3141491
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323415.624715
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323415.892908
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "b",
+        "timestamp": 1770323416.11553
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323416.340826
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323416.52465
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323416.701765
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323417.356446
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323417.86247
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323418.100778
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323418.2568471
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "h",
+        "timestamp": 1770323419.173207
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323419.2921531
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323419.484926
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323419.674507
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323421.655379
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323421.7805882
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323421.99156
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323422.433753
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323422.7557518
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323422.911496
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323424.529557
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323424.6977012
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323425.078214
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323425.2359529
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "h",
+        "timestamp": 1770323425.814107
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323425.926628
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323426.063905
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323426.635185
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323426.802463
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323426.980365
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323427.078277
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323428.2810931
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323428.561634
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323429.657077
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323429.8739898
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323430.059198
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323430.3061252
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "h",
+        "timestamp": 1770323431.299835
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323431.431798
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323431.612743
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323431.7684228
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323431.9058611
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323432.726371
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323433.299924
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323433.4074502
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323433.560452
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323433.860338
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323433.991337
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323434.180984
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323434.241672
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323434.5164642
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323435.571249
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323435.7572649
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323436.034743
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323436.27114
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323436.4851992
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323437.450001
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323437.639116
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323437.737055
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323437.950869
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323438.0574772
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323438.2831628
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323438.509105
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323438.703038
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "b",
+        "timestamp": 1770323439.1589482
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323439.282948
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u015f",
+        "timestamp": 1770323439.625142
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323439.830965
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323439.947125
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323440.049094
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "f",
+        "timestamp": 1770323440.717941
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323440.8284538
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323440.917402
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323441.308183
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323441.508107
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323441.7180722
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323442.006347
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323442.165592
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323442.3596191
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323443.747026
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323443.87974
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323444.005206
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323444.1152909
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.shift_r",
+        "timestamp": 1770323444.860302
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "_",
+        "timestamp": 1770323445.0809689
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "c",
+        "timestamp": 1770323446.418914
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323446.787374
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323446.987011
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323447.113763
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323447.23358
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323447.8494349
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323448.094196
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323448.29489
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323449.2243001
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "c",
+        "timestamp": 1770323449.725659
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323449.9539258
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323450.279822
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323450.5396469
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "o",
+        "timestamp": 1770323451.1596339
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323451.305724
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.shift_r",
+        "timestamp": 1770323451.7529678
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "_",
+        "timestamp": 1770323452.161149
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "v",
+        "timestamp": 1770323452.869308
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "2",
+        "timestamp": 1770323453.20693
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323453.6808121
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "1",
+        "timestamp": 1770323453.8558478
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323454.039683
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323454.820223
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323455.0310662
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323455.20206
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323455.3253708
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "f",
+        "timestamp": 1770323456.8892758
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323457.021364
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323457.093549
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323457.47455
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323457.628763
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323457.849437
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323458.1098628
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323458.490443
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "t",
+        "timestamp": 1770323458.9651682
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323459.139353
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323459.292264
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323459.451158
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323459.653044
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323459.8554828
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323460.077638
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323460.231522
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "y",
+        "timestamp": 1770323460.3430028
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323460.4663308
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323460.5831091
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323460.786457
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323460.880346
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "m",
+        "timestamp": 1770323461.062654
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323461.211605
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.enter",
+        "timestamp": 1770323461.502303
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323476.280322,
+        "x": 204.4921875,
+        "y": 746.16015625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323476.921497
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323477.081131
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "s",
+        "timestamp": 1770323477.272191
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323477.360883
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323477.557496
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323477.7622
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u00e7",
+        "timestamp": 1770323478.704986
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323478.9303958
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323479.0900412
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323479.314281
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.backspace",
+        "timestamp": 1770323479.8253272
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323480.347201
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "l",
+        "timestamp": 1770323480.543819
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "\u0131",
+        "timestamp": 1770323480.713849
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "r",
+        "timestamp": 1770323480.873936
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323480.958912
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "p",
+        "timestamp": 1770323482.376097
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "e",
+        "timestamp": 1770323482.5104918
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "k",
+        "timestamp": 1770323482.622387
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "i",
+        "timestamp": 1770323482.8931782
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323483.132837
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "b",
+        "timestamp": 1770323483.402071
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "u",
+        "timestamp": 1770323483.632792
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323483.816171
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "d",
+        "timestamp": 1770323483.982135
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "a",
+        "timestamp": 1770323484.2090912
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "n",
+        "timestamp": 1770323484.305212
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.space",
+        "timestamp": 1770323484.473581
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323487.8638039,
+        "x": 693.109375,
+        "y": 576.24609375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323492.629997,
+        "x": 1030.2421875,
+        "y": 915.90234375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323495.813619,
+        "x": 932.7421875,
+        "y": 515.29296875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323496.27173
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "v",
+        "timestamp": 1770323496.452258
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323499.497293,
+        "x": 704.76171875,
+        "y": 803.98046875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323500.046722,
+        "x": 702.8046875,
+        "y": 803.8671875
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323515.763564,
+        "x": 1096.796875,
+        "y": 918.3515625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323516.5633569,
+        "x": 1027.55859375,
+        "y": 273.390625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323517.180178,
+        "x": 1024.125,
+        "y": 232.94140625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "Key.cmd",
+        "timestamp": 1770323517.872654
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "keyboard",
+        "value": "c",
+        "timestamp": 1770323518.0767648
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323519.36462,
+        "x": 1003.22265625,
+        "y": 45.46484375
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323520.2799308,
+        "x": 879.71875,
+        "y": 56.00390625
+    },
+    {
+        "session_id": "178ab2c9",
+        "event_type": "mouse_click",
+        "value": "Button.left",
+        "timestamp": 1770323521.813619,
+        "x": 1197.44140625,
+        "y": 299.578125
+    }
+]
